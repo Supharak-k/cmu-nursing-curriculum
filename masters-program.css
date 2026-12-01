@@ -1,0 +1,67 @@
+/* Per-field Master's programme pages (masters-*.html) */
+.ug-page .mp-plans { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.ug-page .mp-total { display: flex; align-items: baseline; gap: .5rem; margin: 0 0 .8rem; color: var(--ci-gray-dark); }
+.ug-page .mp-total b { color: var(--lv-deep); font-size: 2.6rem; font-weight: 700; line-height: 1; }
+
+
+.ug-page .mp-admission { display: grid; gap: 1.4rem; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.ug-page .mp-admission .ug-round li { margin: .35rem 0; }
+
+.ug-page .mp-people { display: grid; gap: .8rem; margin: 0; padding: 0; list-style: none; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.ug-page .mp-person { display: flex; flex-direction: column; gap: .2rem; padding: 1rem 1.2rem; border-radius: 14px; background: #fff; box-shadow: 0 .4rem 1.2rem rgba(201, 74, 16, .09); }
+.ug-page .mp-person b { font-weight: 600; color: var(--ink); }
+.ug-page .mp-person span { color: var(--lv-deep); font-size: .9rem; }
+.ug-page .mp-contact { margin-top: 1.6rem; color: var(--ci-gray-dark); }
+
+@media (max-width: 860px) {
+  .ug-page .mp-admission { grid-template-columns: 1fr; }
+}
+
+/* field rows on masters.html are links to the per-field pages */
+.ug-page .dg-frow-link { display: flex; flex: 1; align-items: center; gap: .85rem; color: inherit; text-decoration: none; }
+.ug-page .dg-frow-link > div { flex: 1; }
+.ug-page .dg-frow-go { flex: 0 0 auto; width: 1.1rem; height: 1.1rem; color: var(--ci-orange); transition: transform .2s; }
+.ug-page .dg-frow:hover .dg-frow-go { transform: translateX(3px); }
+.ug-page .dg-frow-link:focus-visible { outline: 2px solid var(--ci-orange); outline-offset: 2px; border-radius: 10px; }
+
+/* Committee: centre every row (the last row is often incomplete). Card widths match doctoral.css columns. */
+.ug-page .phd-committee { --cols: 6; --gap: .8rem; --w: calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols)); display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap); }
+.ug-page .phd-committee .phd-member { flex: 0 0 var(--w); width: var(--w); }
+.ug-page .phd-committee .phd-member:first-child { width: var(--w); margin-inline: calc((100% - var(--w)) / 2); }
+@media (max-width: 1180px) { .ug-page .phd-committee { --cols: 4; } }
+@media (max-width: 900px) { .ug-page .phd-committee { --cols: 3; } }
+@media (max-width: 700px) { .ug-page .phd-committee { --cols: 2; --gap: .7rem; } }
+
+/* Same hero as the other pages (masters.html), single column so the title spans the full width */
+.ug-page .mp-hero .degree-hero-grid { grid-template-columns: minmax(0, 1fr); }
+.ug-page .mp-hero h1, .ug-page .mp-hero .degree-lede { max-width: none; }
+.ug-page .mp-hero h2.mp-h1-sub { max-width: none; margin: 0 0 .35rem; color: #fff; text-shadow: 0 2px 18px rgba(0, 0, 0, .45); font-size: clamp(1.15rem, 2.2vw, 1.8rem); font-weight: 500; line-height: 1.3; letter-spacing: normal; }
+.ug-page .mp-hero h3.mp-h1-main { max-width: none; margin: 0 0 1.6rem; color: #fff; text-shadow: 0 2px 18px rgba(0, 0, 0, .45); font-size: clamp(2.2rem, 5vw, 4.2rem); font-weight: 700; line-height: 1.15; letter-spacing: normal; text-wrap: balance; }
+.ug-page .mp-hero h3.mp-h1-main::after { content: ""; display: block; width: 4.5rem; height: 5px; margin-top: 1.1rem; border-radius: 5px; background: #FBB94B; }
+
+/* Orange Master's theme for the committee cards (doctoral.css uses purple borders) */
+.ug-page .phd-member { border: 0; box-shadow: 0 .7rem 2rem rgba(201, 74, 16, .12); }
+.ug-page .phd-member:hover { box-shadow: 0 1.1rem 2.4rem rgba(201, 74, 16, .2); }
+.ug-page .phd-member:first-child { border: 0; box-shadow: 0 1rem 2.2rem rgba(241, 100, 34, .25); }
+.ug-page .phd-member:first-child .phd-member-role { background: #F16422; color: #fff; }
+.ug-page .phd-photo { background-color: var(--lv-tint); }
+.ug-page .mp-plan .mp-total { margin: .2rem 0 .4rem; }
+
+/* Plan cards use the doctoral layout (.phd-plan); column count follows the number of plans */
+.ug-page .phd-plans.mp-plans-1 { grid-template-columns: minmax(0, 1fr); max-width: 34rem; }
+.ug-page .phd-plans.mp-plans-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ug-page .phd-plans.mp-plans-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ug-page .phd-plan { box-shadow: 0 .8rem 2rem rgba(201, 74, 16, .12); }
+@media (max-width: 1100px) { .ug-page .phd-plans.mp-plans-2, .ug-page .phd-plans.mp-plans-3 { grid-template-columns: 1fr; max-width: 640px; } }
+
+/* Fee table (doctoral layout) in the orange Master's theme */
+.ug-page .phd-fee-icon { background: var(--lv-tint); }
+.ug-page .phd-fee-note { background: var(--lv-tint); border-color: #f1642233; }
+.ug-page .phd-table-wrap { border-color: #f1642230; box-shadow: 0 .6rem 1.6rem rgba(201, 74, 16, .1); }
+.ug-page .phd-fee th + th { border-left-color: rgba(255, 255, 255, .25); }
+.ug-page .phd-fee td + td, .ug-page .phd-fee td { border-color: #f164221f; }
+
+/* Section headings stay on one line */
+.mp-page .ug-heading, .mp-page .ug-heading h2 { max-width: none; }
+.mp-page .ug-heading h2 { font-size: clamp(1.7rem, 4vw, 3rem); text-wrap: nowrap; }
+@media (max-width: 640px) { .mp-page .ug-heading h2 { text-wrap: balance; } }
