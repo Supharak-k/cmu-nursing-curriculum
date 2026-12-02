@@ -65,3 +65,5 @@
 .mp-page .ug-heading, .mp-page .ug-heading h2 { max-width: none; }
 .mp-page .ug-heading h2 { font-size: clamp(1.7rem, 4vw, 3rem); text-wrap: nowrap; }
 @media (max-width: 640px) { .mp-page .ug-heading h2 { text-wrap: balance; } }
+.mp-br-desktop { display: none; }
+@media (min-width: 992px) { .mp-br-desktop { display: inline; } }
