@@ -67,3 +67,16 @@
 @media (max-width: 640px) { .mp-page .ug-heading h2 { text-wrap: balance; } }
 .mp-br-desktop { display: none; }
 @media (min-width: 992px) { .mp-br-desktop { display: inline; } }
+.mp-page .phd-num { background: #FDE6D8; color: var(--ci-orange-deep, #D9480F); }
+
+.mp-faq { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+.mp-faq-col { display: grid; align-content: start; gap: 2rem; min-width: 0; }
+.mp-faq-cat { display: flex; align-items: center; gap: .8rem; margin: 0 0 .9rem; color: var(--ink); font-size: clamp(1.25rem, 2.2vw, 1.6rem); font-weight: 700; }
+.mp-faq-n { display: grid; place-items: center; min-width: 2.6rem; height: 2.6rem; padding: 0 .5rem; border-radius: 999px; background: #FDE6D8; color: var(--ci-orange-deep, #D9480F); font-size: 1rem; font-weight: 700; }
+.ug-page .mp-faq-item summary { cursor: pointer; }
+.mp-faq-a { padding: .2rem 1.6rem 1.3rem 1.6rem; line-height: 1.75; }
+.mp-faq-a p { margin: .5rem 0; }
+.mp-faq-a ul { margin: .4rem 0 .6rem; padding-left: 1.3rem; }
+.mp-faq-a li { margin: .35rem 0; }
+.mp-faq-a li::marker { color: var(--ci-orange); }
+.mp-faq-a a { color: var(--ci-orange-deep, #D9480F); text-decoration: underline; }
