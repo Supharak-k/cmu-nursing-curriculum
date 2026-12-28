@@ -237,6 +237,7 @@
 .ug-quota h4 { margin: 0 0 .4rem; color: var(--ink); font-size: 1.05rem; }
 .ug-quota ul { padding: 0 0 0 1.1rem; font-weight: 400; }
 .ug-quota .ug-link { margin: .6rem 0 0; }
+.ug-quota li li a { color: var(--ci-orange-deep); font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
 
 /* ---------- Admission heading row: title left · official link right ---------- */
 .ug-heading-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; max-width: none; }
